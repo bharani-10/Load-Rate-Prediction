@@ -119,21 +119,3 @@ signal fields, which are handled by the model's training-fitted imputers.
 | `reports/assessment_report.pdf` | Assessment report with observed results and project figures. |
 | `reports/loom_script.md` | Timed narration and screen-sharing guide; this is not a video. |
 
-Do not submit predictions as evaluation metrics. The validation target is
-unknown in this project.
-
-## Loom recording and submission
-
-The assessment requests a Loom video link. To submit it:
-
-1. Record a 2–3 minute walkthrough in Loom and keep the camera on.
-2. Show the project, execution/results, final prediction CSV, report, and
-   December chart using [reports/loom_script.md](reports/loom_script.md) as a
-   speaking guide.
-3. Publish the recording using Loom's sharing controls.
-4. Copy the shareable video URL.
-5. Paste that URL into the company's **“Please attach a link to your Loom
-   video”** application field.
-
-The Loom script is only narration guidance; no video URL is included or
-fabricated in this repository.
