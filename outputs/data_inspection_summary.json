@@ -1,0 +1,182 @@
+{
+  "training_rows": 48000,
+  "training_columns": [
+    "load_id",
+    "pickup",
+    "delivery",
+    "pickup_lat",
+    "pickup_lon",
+    "delivery_lat",
+    "delivery_lon",
+    "distance",
+    "equipment",
+    "weight",
+    "date",
+    "market_index",
+    "quote_signal",
+    "posted_rate"
+  ],
+  "validation_rows": 12000,
+  "validation_columns": [
+    "load_id",
+    "pickup",
+    "delivery",
+    "pickup_lat",
+    "pickup_lon",
+    "delivery_lat",
+    "delivery_lon",
+    "distance",
+    "equipment",
+    "weight",
+    "date",
+    "market_index",
+    "quote_signal"
+  ],
+  "target": "posted_rate",
+  "target_summary": {
+    "count": 48000,
+    "mean": 2373.9806822916667,
+    "median": 2030.76,
+    "std": 1486.4932447622946,
+    "min": 57.22,
+    "max": 25533.0
+  },
+  "missing_values": {
+    "weight": 300,
+    "market_index": 374
+  },
+  "missing_percent": {
+    "weight": 0.625,
+    "market_index": 0.7791666666666667
+  },
+  "duplicate_rows": 0,
+  "duplicate_ids": 0,
+  "numeric_features": [
+    "pickup_lat",
+    "pickup_lon",
+    "delivery_lat",
+    "delivery_lon",
+    "distance",
+    "weight",
+    "market_index",
+    "quote_signal"
+  ],
+  "categorical_features": [
+    "pickup",
+    "delivery",
+    "equipment"
+  ],
+  "outlier_counts_iqr": {
+    "pickup_lat": 0,
+    "pickup_lon": 453,
+    "delivery_lat": 0,
+    "delivery_lon": 467,
+    "distance": 32,
+    "weight": 424,
+    "market_index": 0,
+    "quote_signal": 1956,
+    "posted_rate": 260
+  },
+  "constant_features_after_engineering": [],
+  "date_min": "2025-01-01",
+  "date_max": "2025-10-31",
+  "prediction_only_columns": [],
+  "training_only_columns": [
+    "posted_rate"
+  ],
+  "negative_weight_rows": 292,
+  "leakage_assessment": "posted_rate is the only labeled target and is excluded from predictor inputs; load_id is sequential and excluded. Validation predictor schema matches training apart from the target.",
+  "validation_feature_comparison": {
+    "pickup_lat": {
+      "training_mean": 35.64754474875,
+      "validation_mean": 35.574215894999995,
+      "training_missing": 0,
+      "validation_missing": 0
+    },
+    "pickup_lon": {
+      "training_mean": -90.92896441729165,
+      "validation_mean": -90.72487969083332,
+      "training_missing": 0,
+      "validation_missing": 0
+    },
+    "delivery_lat": {
+      "training_mean": 35.641174907916664,
+      "validation_mean": 35.60953833083333,
+      "training_missing": 0,
+      "validation_missing": 0
+    },
+    "delivery_lon": {
+      "training_mean": -90.85731029354167,
+      "validation_mean": -90.91352988416666,
+      "training_missing": 0,
+      "validation_missing": 0
+    },
+    "distance": {
+      "training_mean": 1135.8566541666667,
+      "validation_mean": 1141.7730999999999,
+      "training_missing": 0,
+      "validation_missing": 0
+    },
+    "weight": {
+      "training_mean": 31028.844004192873,
+      "validation_mean": 30506.636248415714,
+      "training_missing": 300,
+      "validation_missing": 165
+    },
+    "market_index": {
+      "training_mean": 1.0833867156595136,
+      "validation_mean": 0.9269130491022041,
+      "training_missing": 374,
+      "validation_missing": 249
+    },
+    "quote_signal": {
+      "training_mean": 2.0624678412499997,
+      "validation_mean": 2.0513338391666665,
+      "training_missing": 0,
+      "validation_missing": 0
+    },
+    "pickup": {
+      "training_unique": 64,
+      "validation_unique": 72,
+      "unseen_validation_categories": [
+        "Allentown",
+        "Charlotte",
+        "Chicago",
+        "Jackson",
+        "Knoxville",
+        "Laredo",
+        "Norfolk",
+        "San Diego"
+      ]
+    },
+    "delivery": {
+      "training_unique": 64,
+      "validation_unique": 72,
+      "unseen_validation_categories": [
+        "Allentown",
+        "Charlotte",
+        "Chicago",
+        "Jackson",
+        "Knoxville",
+        "Laredo",
+        "Norfolk",
+        "San Diego"
+      ]
+    },
+    "equipment": {
+      "training_unique": 3,
+      "validation_unique": 3,
+      "unseen_validation_categories": []
+    }
+  },
+  "correlation_with_target": {
+    "distance": 0.9085191518300795,
+    "delivery_lon": -0.2570857340087841,
+    "pickup_lon": -0.25505844108035686,
+    "delivery_lat": -0.09196994067618612,
+    "pickup_lat": -0.09087344118669202,
+    "quote_signal": -0.03985797823788269,
+    "weight": 0.034839864177600564,
+    "market_index": 0.03416509829557221
+  }
+}

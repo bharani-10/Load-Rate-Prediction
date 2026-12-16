@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+.idea/
+.vscode/
+*.tmp
+*.cache
+scorer_results/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

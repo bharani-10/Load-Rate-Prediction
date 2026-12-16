@@ -1,0 +1,17 @@
+{
+  "selected_model": "HistGradientBoosting",
+  "selection_metric": "mae",
+  "validation_strategy": "chronological 80/20 split by unique date",
+  "holdout_start_date": "2025-09-01",
+  "training_rows": 38477,
+  "holdout_rows": 9523,
+  "training_start_date": "2025-01-01",
+  "training_end_date": "2025-08-31",
+  "holdout_end_date": "2025-10-31",
+  "metrics": {
+    "model": "HistGradientBoosting",
+    "mae": 146.15655254896566,
+    "rmse": 643.445606676552,
+    "r2": 0.8222192216129786
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "evaluation_type": "internal chronological holdout; not final unlabeled validation data",
+  "rows": 9523,
+  "mae": 146.15655254896566,
+  "rmse": 643.445606676552,
+  "r2": 0.8222192216129786,
+  "mean_residual_actual_minus_predicted": 54.709253881611225,
+  "median_absolute_error": 56.6016074449617
+}
